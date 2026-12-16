@@ -43,6 +43,11 @@ yearCreated: 2026
 alternativeNames:
 - TRACE Act
 - H.R. 11301
+# Which provider pages show the preview checks below (network build_regulations.py).
+# TRACE reaches platforms that let users upload or download AI models, agents and tools.
+applies_when_tags: [model deployment, model serving, model hosting, model registry, model marketplace,
+  model hub, open source models, open models, ai models]
+applies_to_providers: [hugging-face, replicate, together-ai]
 preview_checks:
 - check: model-provenance-machine-readable
   evidence: A base-model or lineage field in model cards or the model metadata API
