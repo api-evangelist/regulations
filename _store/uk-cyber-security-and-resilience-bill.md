@@ -1,6 +1,12 @@
 ---
 name: UK Cyber Security and Resilience Bill
 kind: bill
+status: passed
+status_as_of: "2026-12-16"
+last_action: "2026-12-14 Commons considered the Lords message; Royal Assent pending"
+source_ids:
+- uk-4035
+status_basis: "UK Bills API, bill 4035 stages"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

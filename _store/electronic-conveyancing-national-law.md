@@ -3,6 +3,9 @@ name: Electronic Conveyancing National Law
 slug: electronic-conveyancing-national-law
 title: Electronic Conveyancing National Law (ECNL)
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: Australia (state and territory)
 scope: sectoral
 countries:

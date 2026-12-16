@@ -9,6 +9,9 @@ headers:
   note: The FTC's 2021 Safeguards amendments require encryption in transit explicitly.
 name: Gramm-Leach-Bliley Act
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

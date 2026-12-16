@@ -3,6 +3,9 @@ name: IDX
 slug: idx-policy
 title: Internet Data Exchange (IDX)
 kind: industry-policy
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States (trade association / local MLS)
 scope: sectoral
 countries:

@@ -5,6 +5,9 @@ standards:
   note: The industry data-sharing standard the CFPB rule points to as the qualified interface.
 name: Dodd-Frank Section 1033
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

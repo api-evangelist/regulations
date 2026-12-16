@@ -43,11 +43,37 @@ sub: All Regulations
       </p>
       {% if kind_note %}<p class="text-muted small fst-italic mb-4">{{ kind_note }}</p>{% endif %}
       {% endif %}
+      {% if page.status %}
+      {% case page.status %}
+        {% when "in-force" %}{% assign st_label = "In force" %}{% assign st_class = "text-success-emphasis" %}
+        {% when "partially-in-force" %}{% assign st_label = "Partly in force" %}{% assign st_class = "text-success-emphasis" %}
+        {% when "enacted" %}{% assign st_label = "Enacted, not yet in force" %}{% assign st_class = "text-warning-emphasis" %}
+        {% when "passed" %}{% assign st_label = "Passed, awaiting assent or signature" %}{% assign st_class = "text-warning-emphasis" %}
+        {% when "passed-chamber" %}{% assign st_label = "Passed one chamber" %}{% assign st_class = "text-warning-emphasis" %}
+        {% when "committee" %}{% assign st_label = "In committee" %}{% assign st_class = "text-danger-emphasis" %}
+        {% when "introduced" %}{% assign st_label = "Introduced" %}{% assign st_class = "text-danger-emphasis" %}
+        {% when "dead" %}{% assign st_label = "Died" %}{% assign st_class = "text-body-secondary" %}
+        {% when "repealed" %}{% assign st_label = "Repealed" %}{% assign st_class = "text-body-secondary" %}
+        {% else %}{% assign st_label = page.status %}{% assign st_class = "text-body-secondary" %}
+      {% endcase %}
+      <p class="small mb-4">
+        <strong class="{{ st_class }}">{{ st_label }}</strong>{% if page.effective %} &middot; effective {{ page.effective }}{% endif %}{% if page.last_action %}<br><span class="text-muted">Last action: {{ page.last_action }}</span>{% endif %}
+        <br><span class="text-muted">Status as of {{ page.status_as_of }}{% if page.status_basis and page.status_basis != "default" %} &mdash; {{ page.status_basis }}{% endif %}</span>
+      </p>
+      {% endif %}
 
       {% if page.description %}
       <div class="post-body mb-4">
         <p>{{ page.description }}</p>
       </div>
+      {% if page.preview_checks %}
+      <h2 class="h5 mt-4">Preview checks</h2>
+      <p class="text-muted small">What a provider could show from the outside if this became law. Not weighted in any score until it is enacted.</p>
+      <table class="table table-sm small mb-4">
+        <thead><tr><th>Check</th><th>Evidence</th><th>Section</th></tr></thead>
+        <tbody>{% for c in page.preview_checks %}<tr><td><code>{{ c.check }}</code></td><td>{{ c.evidence }}</td><td>{{ c.hook }}</td></tr>{% endfor %}</tbody>
+      </table>
+      {% endif %}
       {% endif %}
 
       {{ content }}

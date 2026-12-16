@@ -5,6 +5,9 @@ headers:
   observable: edge
 name: OSFI Guideline B-13
 kind: regulator-guidance
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: Canada
 scope: sectoral
 countries:

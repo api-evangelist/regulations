@@ -17,6 +17,9 @@ standards:
   note: The framework organizations most use to demonstrate HIPAA Security Rule coverage.
 name: HIPAA
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

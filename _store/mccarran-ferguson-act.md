@@ -6,6 +6,9 @@ standards:
     stayed in an EDI idiom for fifty years.
 name: McCarran-Ferguson Act
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

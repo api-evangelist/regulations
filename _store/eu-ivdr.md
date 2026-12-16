@@ -3,6 +3,9 @@ name: EU IVDR
 title: EU In Vitro Diagnostic Medical Devices Regulation (2017/746)
 slug: eu-ivdr
 kind: regulation
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: European Union
 scope: sectoral
 countries:

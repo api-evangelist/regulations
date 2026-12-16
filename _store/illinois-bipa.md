@@ -1,6 +1,9 @@
 ---
 name: Illinois Biometric Information Privacy Act
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States (Illinois)
 scope: horizontal
 countries:

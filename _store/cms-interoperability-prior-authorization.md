@@ -22,6 +22,9 @@ standards:
   note: The Patient Access API exposes claims via CARIN Blue Button.
 name: CMS Interoperability & Prior Authorization Rule
 kind: regulator-guidance
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

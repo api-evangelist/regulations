@@ -87,6 +87,9 @@ standards:
   note: The XS2A framework most EU banks implement to satisfy PSD2's dedicated-interface requirement.
 name: PSD2
 kind: directive
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: European Union / United Kingdom
 scope: sectoral
 countries:

@@ -1,6 +1,12 @@
 ---
 name: Protecting Privacy and Consumer Data Act (Bill C-36)
 kind: bill
+status: introduced
+status_as_of: "2026-12-16"
+last_action: "2026-06-15 First reading in the House of Commons"
+source_ids:
+- ca-45-1-c-36
+status_basis: "LEGISinfo, bill 45-1 C-36"
 jurisdiction: Canada
 scope: horizontal
 countries:

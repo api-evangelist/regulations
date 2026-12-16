@@ -3,6 +3,9 @@ name: FERC Order 889
 slug: ferc-order-889
 title: FERC Order 889 (OASIS)
 kind: regulator-guidance
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States (federal)
 scope: sectoral
 countries:

@@ -5,6 +5,9 @@ standards:
   note: TEFCA increasingly incorporates FHIR alongside document-based exchange.
 name: TEFCA
 kind: regulator-guidance
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

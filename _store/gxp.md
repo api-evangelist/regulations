@@ -3,6 +3,9 @@ name: GxP
 title: GxP — Good Laboratory, Clinical and Manufacturing Practice
 slug: gxp
 kind: framework
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: International
 scope: sectoral
 regions:

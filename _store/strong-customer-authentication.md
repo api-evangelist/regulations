@@ -13,6 +13,9 @@ standards:
   note: The OBIE standard mandates SCA-compliant auth across its Read/Write APIs.
 name: Strong Customer Authentication
 kind: directive
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: European Union / United Kingdom
 scope: sectoral
 countries:

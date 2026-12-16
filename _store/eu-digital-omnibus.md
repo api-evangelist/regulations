@@ -1,6 +1,10 @@
 ---
 name: EU Digital Omnibus
 kind: regulation
+status: partially-in-force
+status_as_of: "2026-12-16"
+effective: "2026-07-27 (AI amendments); data amendments still in negotiation"
+status_basis: "the entry's own text"
 jurisdiction: European Union
 scope: horizontal
 countries:

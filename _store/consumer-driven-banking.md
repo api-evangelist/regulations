@@ -1,6 +1,9 @@
 ---
 name: Consumer-Driven Banking Framework
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: Canada
 scope: sectoral
 countries:

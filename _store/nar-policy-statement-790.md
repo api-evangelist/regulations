@@ -10,6 +10,9 @@ name: NAR Policy Statement 7.90
 slug: nar-policy-statement-790
 title: NAR MLS Policy Statement 7.90
 kind: industry-policy
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States (trade association)
 scope: sectoral
 countries:

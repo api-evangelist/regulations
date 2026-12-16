@@ -3,6 +3,9 @@ name: DMCC Act 2024
 slug: dmcca-2024
 title: Digital Markets, Competition and Consumers Act 2024
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United Kingdom
 scope: horizontal
 countries:

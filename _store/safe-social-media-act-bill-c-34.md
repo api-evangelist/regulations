@@ -1,6 +1,12 @@
 ---
 name: Safe Social Media Act (Bill C-34)
 kind: bill
+status: introduced
+status_as_of: "2026-12-16"
+last_action: "2026-06-10 First reading in the House of Commons"
+source_ids:
+- ca-45-1-c-34
+status_basis: "the entry's own text; confirm on LEGISinfo"
 jurisdiction: Canada
 scope: horizontal
 countries:

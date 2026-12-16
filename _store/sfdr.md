@@ -1,6 +1,9 @@
 ---
 name: Sustainable Finance Disclosure Regulation
 kind: regulation
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: European Union
 scope: sectoral
 countries:
