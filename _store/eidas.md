@@ -16,6 +16,9 @@ standards:
   note: eIDAS QWAC certificates are what mutual-TLS presents to prove which licensed third party is connecting.
 name: eIDAS
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: European Union
 scope: horizontal
 countries:

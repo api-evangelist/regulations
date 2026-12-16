@@ -8,6 +8,9 @@ name: Ontario Regulation 633/21
 slug: ontario-reg-633-21
 title: Ontario Regulation 633/21 (Energy Data)
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: Ontario, Canada
 scope: sectoral
 countries:

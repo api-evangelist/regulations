@@ -3,6 +3,9 @@ name: CAP Accreditation
 title: College of American Pathologists Laboratory Accreditation Program
 slug: cap-accreditation
 kind: accreditation
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

@@ -3,6 +3,9 @@ name: Australian Consumer Law
 slug: australian-consumer-law
 title: Australian Consumer Law (ACL)
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: Australia
 scope: horizontal
 countries:

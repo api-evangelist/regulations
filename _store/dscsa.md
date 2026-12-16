@@ -6,6 +6,9 @@ standards:
     requirement.
 name: Drug Supply Chain Security Act
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

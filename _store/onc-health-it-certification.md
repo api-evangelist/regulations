@@ -22,6 +22,9 @@ standards:
   note: The data classes certified health IT must support.
 name: ONC Health IT Certification Program
 kind: regulator-guidance
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

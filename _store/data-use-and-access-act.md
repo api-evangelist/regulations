@@ -1,6 +1,9 @@
 ---
 name: Data (Use and Access) Act 2025
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United Kingdom
 scope: horizontal
 countries:

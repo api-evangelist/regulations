@@ -3,6 +3,9 @@ name: Air Passenger Protection Regulations
 slug: air-passenger-protection-regulations
 title: Air Passenger Protection Regulations (APPR)
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: Canada
 scope: sectoral
 countries:

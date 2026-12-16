@@ -8,6 +8,9 @@ name: Ofgem Data Best Practice Guidance
 slug: ofgem-data-best-practice
 title: Ofgem Data Best Practice Guidance
 kind: regulator-guidance
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: Great Britain
 scope: sectoral
 countries:

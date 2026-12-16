@@ -1,6 +1,9 @@
 ---
 name: Accessibility for Ontarians with Disabilities Act
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: Ontario, Canada
 scope: horizontal
 countries:

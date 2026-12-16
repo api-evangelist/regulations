@@ -3,6 +3,9 @@ name: ATOL
 slug: atol
 title: Air Travel Organiser's Licence (ATOL)
 kind: licence
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

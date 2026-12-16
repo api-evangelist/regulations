@@ -7,6 +7,9 @@ name: IATA Resolution 850m
 slug: iata-resolution-850m
 title: IATA Resolution 850m (Agency Debit Memos)
 kind: industry-policy
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: International
 scope: sectoral
 regions:

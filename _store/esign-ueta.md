@@ -6,6 +6,9 @@ standards:
     not.
 name: ESIGN and UETA
 kind: regulation
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: horizontal
 countries:

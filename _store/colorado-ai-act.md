@@ -1,6 +1,10 @@
 ---
 name: Colorado AI Act
 kind: statute
+status: enacted
+status_as_of: "2026-12-16"
+effective: "2027-01-01"
+status_basis: "the entry's own text: delayed to 30 June 2026, then to 1 January 2027"
 jurisdiction: United States (Colorado)
 scope: horizontal
 countries:

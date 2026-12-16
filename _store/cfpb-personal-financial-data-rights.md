@@ -6,6 +6,9 @@ standards:
     data sharing.
 name: CFPB Personal Financial Data Rights Rule
 kind: regulator-guidance
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

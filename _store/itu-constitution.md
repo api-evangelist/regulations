@@ -1,6 +1,9 @@
 ---
 name: ITU Constitution and Radio Regulations
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: International
 scope: sectoral
 regions:

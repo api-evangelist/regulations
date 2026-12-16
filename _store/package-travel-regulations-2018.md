@@ -3,6 +3,9 @@ name: Package Travel Regulations 2018
 slug: package-travel-regulations-2018
 title: Package Travel and Linked Travel Arrangements Regulations 2018
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

@@ -3,6 +3,9 @@ name: 21 CFR Part 11
 title: 21 CFR Part 11 — Electronic Records and Electronic Signatures
 slug: 21-cfr-part-11
 kind: regulation
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: United States
 scope: sectoral
 countries:

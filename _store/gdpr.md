@@ -14,6 +14,9 @@ headers:
   observable: edge
 name: GDPR
 kind: statute
+status: in-force
+status_as_of: "2026-12-16"
+status_basis: "default"
 jurisdiction: European Union / United Kingdom
 scope: horizontal
 countries:
