@@ -2,9 +2,21 @@
 name: Colorado AI Act
 kind: statute
 status: enacted
-status_as_of: "2026-12-16"
+status_as_of: "2026-12-18"
 effective: "2027-01-01"
-status_basis: "the entry's own text: delayed to 30 June 2026, then to 1 January 2027"
+status_basis: "leg.colorado.gov: SB 26-189 signed 2026-05-14 (Session Laws ch. 131), repeals and reenacts the SB 24-205 provisions, duties from 2027-01-01; Colorado SOS eDocket 2026-00360: AG rules 4 CCR 904-6 adopted 2026-11-19, effective 2027-01-14"
+last_action: "2026-12-09: AG rules 4 CCR 904-6 filed with the Secretary of State (effective 2027-01-14)"
+phases:
+- date: "2024-05-17"
+  what: "SB 24-205 signed (original Colorado AI Act)"
+- date: "2026-05-14"
+  what: "SB 26-189, the Automated Decision Making Technology Act, signed: repeals and reenacts the SB 24-205 provisions"
+- date: "2027-01-01"
+  what: "developer documentation, consumer notice, adverse-outcome explanation and human-review duties apply"
+- date: "2027-01-14"
+  what: "AG rules 4 CCR 904-6 (ADMT and Conversational AI Service Rules) take effect"
+- date: "2030-01-01"
+  what: "AG's 60-day notice-and-cure requirement before enforcement ends"
 jurisdiction: United States (Colorado)
 scope: horizontal
 countries:
@@ -35,14 +47,21 @@ tags:
 - Regulation
 common:
 - type: Legislation
+  url: https://leg.colorado.gov/bills/sb26-189
+- type: Legislation
   url: https://leg.colorado.gov/bills/sb24-205
-url: https://leg.colorado.gov/bills/sb24-205
+- type: Regulation
+  url: https://www.coloradosos.gov/CCR/eDocketDetails.do?trackingNum=2026-00360
+url: https://leg.colorado.gov/bills/sb26-189
 yearCreated: 2024
 alternativeNames:
 - SB 24-205
 - Colorado Artificial Intelligence Act
 - CAIA
 - SB 189
+- SB 26-189
+- Automated Decision Making Technology Act
+- ADMT Act
 companyCount: 3
 companyCountQuarter: q4-2026
 companyCountBasis: uncapped full-corpus read of qualified job corpora, hardened word-boundary matcher,
@@ -64,7 +83,16 @@ What it originally required, for "consequential decisions" in employment, lendin
   * **Consumer notice and a right to appeal** - Told that an AI system was involved, and able to ask for human review.
   * **Attorney-General enforcement** - No private right of action.
 
-Then it was delayed to 30 June 2026, delayed again to 1 January 2027, and in the same breath rewritten. SB 189 stripped out the deployer risk-management and impact-assessment duties — the compliance machinery — and left a narrower automated-decision law.
+Then it was delayed to 30 June 2026, delayed again to 1 January 2027, and in the same breath rewritten. SB 26-189, the Automated Decision Making Technology Act, signed on 14 May 2026, repeals and reenacts the original provisions. It stripped out the deployer risk-management and impact-assessment duties — the compliance machinery — and left a narrower automated-decision law. From 1 January 2027, for technology that materially influences a consequential decision (education, employment, housing, lending, insurance, health care, essential government services):
+
+  * **Developer documentation to deployers** - Intended uses, categories of training data, known limitations, and instructions for appropriate use and human review, with notice of material updates.
+  * **Consumer notice at the point of interaction** - Clear and conspicuous.
+  * **An explanation after an adverse outcome** - A plain-language description of the technology's role within 30 days.
+  * **Data access, correction, and human review** - Consumers can request the personal data used, correct it, and ask for meaningful human review and reconsideration.
+  * **Three years of records**, for developers and deployers alike.
+  * **Attorney-General enforcement** - As a deceptive trade practice, with a 60-day notice-and-cure period before 1 January 2030, and still no private right of action.
+
+The Attorney General's rules, 4 CCR 904-6, were adopted on 19 November 2026 and take effect on 14 January 2027. They implement this act and HB 26-1263, the Chatbot Safety Act, which separately sets duties for operators of conversational AI services from 1 January 2027.
 
 The lesson is in *which half* survived. Disclosure obligations survived. Notice-to-the-consumer survived. What did not survive was the continuing internal-process obligation: the annual assessment, the documented risk programme, the thing that costs money every year rather than once. That is the same split visible in the EU, where the Digital Omnibus deferred high-risk conformity assessment by sixteen months while leaving the Article 50 transparency duties untouched on their original date.
 
