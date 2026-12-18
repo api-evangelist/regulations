@@ -6,9 +6,9 @@ standards:
     data sharing.
 name: CFPB Personal Financial Data Rights Rule
 kind: regulator-guidance
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: enacted
+status_as_of: "2026-12-18"
+status_basis: "final rule issued, but a federal court stayed its compliance dates on 2025-10-29 and the CFPB is reconsidering the rule; no compliance date applies"
 jurisdiction: United States
 scope: sectoral
 countries:

@@ -1,9 +1,10 @@
 ---
 name: FSMA Section 204 Food Traceability Rule
 kind: regulation
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: enacted
+status_as_of: "2026-12-18"
+status_basis: "compliance date moved to 2028-07-20 (FDA proposed extension 2025-08-07; appropriations act bars enforcement before then); finalization of the FDA extension not confirmed"
+effective: "2028-07-20"
 jurisdiction: United States
 scope: sectoral
 countries:

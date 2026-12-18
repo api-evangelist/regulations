@@ -1,9 +1,9 @@
 ---
 name: Consumer-Driven Banking Framework
 kind: statute
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: enacted
+status_as_of: "2026-12-18"
+status_basis: "Act received Royal Assent 2026-03-26; no order bringing it into force found, and its regulations are only proposed"
 jurisdiction: Canada
 scope: sectoral
 countries:
