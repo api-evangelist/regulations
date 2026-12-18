@@ -2,8 +2,16 @@
 name: EU Deforestation Regulation
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32023R1115: in force 2023-06-29; obligations apply from 2026-12-30 (large and medium operators) and 2027-06-30 (micro and small), as postponed by Regulation (EU) 2025/2650"
+effective: "2026-12-30"
+phases:
+- date: "2023-06-29"
+  what: "entered into force"
+- date: "2026-12-30"
+  what: "obligations apply to large and medium operators and traders"
+- date: "2027-06-30"
+  what: "obligations apply to micro and small enterprises"
 jurisdiction: European Union
 scope: sectoral
 countries:

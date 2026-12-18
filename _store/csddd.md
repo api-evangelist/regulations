@@ -1,9 +1,17 @@
 ---
 name: Corporate Sustainability Due Diligence Directive
 kind: directive
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: enacted
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex: Directive (EU) 2026/470 postpones application of Directive (EU) 2024/1760 for all companies to 2029-07-26"
+effective: "2029-07-26"
+phases:
+- date: "2024-07-25"
+  what: "entered into force"
+- date: "2028-07-26"
+  what: "transposition deadline for Member States, per Directive (EU) 2026/470"
+- date: "2029-07-26"
+  what: "applies to all companies in scope, per Directive (EU) 2026/470"
 jurisdiction: European Union
 scope: horizontal
 countries:
