@@ -2,8 +2,9 @@
 name: Texas Responsible AI Governance Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://iapp.org/news/a/governor-signs-texas-responsible-artificial-intelligence-governance-act, https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149"
+effective: "2026-01-01"
 jurisdiction: United States (Texas)
 scope: horizontal
 countries:

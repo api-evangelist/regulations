@@ -9,8 +9,12 @@ headers:
 name: NIS2
 kind: directive
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32022L2555: dates of effect"
+effective: "2023-01-16"
+phases:
+- date: "2023-01-16"
+  what: "Entered into force"
 jurisdiction: European Union
 scope: horizontal
 countries:

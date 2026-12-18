@@ -22,9 +22,15 @@ standards:
   note: The Patient Access API exposes claims via CARIN Blue Button.
 name: CMS Interoperability & Prior Authorization Rule
 kind: regulator-guidance
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/policies-and-technology/interoperability-and-prior-authorization-final-rule-cms-0057-f, https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability"
+effective: "2024-04-08"
+phases:
+- date: "2026-01-01"
+  what: "Prior authorization decision timeframes and operational provisions; Patient Access API metrics"
+- date: "2027-01-01"
+  what: "Prior Authorization, Provider Access, Payer-to-Payer and expanded Patient Access APIs"
 jurisdiction: United States
 scope: sectoral
 countries:

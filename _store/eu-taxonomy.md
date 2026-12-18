@@ -2,8 +2,16 @@
 name: EU Taxonomy Regulation
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32020R0852: dates of effect"
+effective: "2020-07-12"
+phases:
+- date: "2020-07-12"
+  what: "provisions apply (official date of effect)"
+- date: "2022-01-01"
+  what: "Climate objectives disclosures apply"
+- date: "2023-01-01"
+  what: "provisions apply (official date of effect)"
 jurisdiction: European Union
 scope: sectoral
 countries:

@@ -9,8 +9,9 @@ slug: iata-resolution-787
 title: IATA Resolution 787 (New Distribution Capability)
 kind: industry-policy
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "guidance or industry policy (no statutory commencement); effective = current version. checked against https://www.iata.org/en/pressroom/pressroom-archive/2014-press-releases/2014-08-07-01/, https://www.transportation.gov/airconsumer/iata-resolution-787-order-show-cause"
+effective: "2012-10"
 jurisdiction: International
 scope: sectoral
 regions:

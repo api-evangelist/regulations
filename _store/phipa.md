@@ -2,8 +2,9 @@
 name: PHIPA
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.ontario.ca/laws/oic/o251649, https://www.ontario.ca/document/ontario-gazette-volume-158-issue-33-august-16-2025"
+effective: "2004-11-01"
 jurisdiction: Ontario, Canada
 scope: sectoral
 countries:

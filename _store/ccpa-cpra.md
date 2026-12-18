@@ -10,8 +10,9 @@ headers:
 name: CCPA / CPRA
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://cppa.ca.gov/regulations/, https://www.cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_noa.pdf"
+effective: "2020-01-01"
 jurisdiction: United States (California)
 scope: horizontal
 countries:

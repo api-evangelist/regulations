@@ -4,8 +4,9 @@ slug: package-travel-regulations-2018
 title: Package Travel and Linked Travel Arrangements Regulations 2018
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.legislation.gov.uk/uksi/2018/634/regulation/1/made, https://www.gov.uk/government/consultations/package-travel-legislation-consultation-on-proposed-amendments"
+effective: "2018-07-01"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

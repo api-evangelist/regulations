@@ -2,8 +2,14 @@
 name: Digital Services Act
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32022R2065: dates of effect"
+effective: "2022-02-17"
+phases:
+- date: "2022-02-17"
+  what: "provisions apply (official date of effect)"
+- date: "2022-11-16"
+  what: "Entry into force (Reg (EU) 2022/2065)"
 jurisdiction: European Union
 scope: horizontal
 countries:

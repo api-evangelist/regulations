@@ -88,8 +88,12 @@ standards:
 name: PSD2
 kind: directive
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32015L2366: dates of effect"
+effective: "2016-01-12"
+phases:
+- date: "2016-01-12"
+  what: "Directive entered into force (not confirmed from fetched source)"
 jurisdiction: European Union / United Kingdom
 scope: sectoral
 countries:

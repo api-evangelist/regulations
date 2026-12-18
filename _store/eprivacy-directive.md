@@ -20,8 +20,12 @@ standards:
 name: ePrivacy Directive
 kind: directive
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32002L0058: dates of effect"
+effective: "2002-07-31"
+phases:
+- date: "2002-07-31"
+  what: "Directive 2002/58/EC in force"
 jurisdiction: European Union
 scope: horizontal
 countries:

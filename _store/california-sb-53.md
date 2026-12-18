@@ -2,8 +2,9 @@
 name: California Transparency in Frontier AI Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53, https://www.whitecase.com/insight-alert/california-enacts-landmark-ai-transparency-law-transparency-frontier-artificial"
+effective: "2026-01-01"
 jurisdiction: United States (California)
 scope: sectoral
 countries:

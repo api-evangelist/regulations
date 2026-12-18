@@ -2,8 +2,14 @@
 name: Corporate Sustainability Reporting Directive
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32022L2464: dates of effect; amended since 2025: 2025-04-14 Directive (EU) 2025/794 of the European Parliament and of the Council of 14 April 2025 amending Directives (EU; 2026-02-24 Directive (EU) 2026/470 of the European Parliament and of the Council of 24 February 2026 amending Directives "
+effective: "2023-01-05"
+phases:
+- date: "2023-01-05"
+  what: "provisions apply (official date of effect)"
+- date: "2024-01-01"
+  what: "Wave 1 (large PIEs) report FY2024"
 jurisdiction: European Union
 scope: horizontal
 countries:

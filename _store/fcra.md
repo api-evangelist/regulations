@@ -2,8 +2,9 @@
 name: Fair Credit Reporting Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.ftc.gov/legal-library/browse/statutes/fair-credit-reporting-act"
+effective: "1971-04-25"
 jurisdiction: United States
 scope: sectoral
 countries:

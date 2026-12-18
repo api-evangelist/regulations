@@ -2,8 +2,9 @@
 name: Australia Online Safety Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions"
+effective: "2022-01-23"
 jurisdiction: Australia
 scope: horizontal
 countries:

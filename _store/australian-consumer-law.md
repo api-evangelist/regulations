@@ -4,8 +4,9 @@ slug: australian-consumer-law
 title: Australian Consumer Law (ACL)
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.accc.gov.au/consumers/consumer-rights-guarantees"
+effective: "2011-01-01"
 jurisdiction: Australia
 scope: horizontal
 countries:

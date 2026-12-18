@@ -43,7 +43,10 @@ Fields that go with it:
 - `status_basis` — where the status came from. `default` means it was set by
   `scripts/backfill_status.py` (in force, or introduced for a bill) and has not
   been checked one by one.
-- `effective` — when it applies, for `enacted` and `partially-in-force`.
+- `effective` — when it first applied (or applies, for `enacted`). For guidance and industry
+  policies, which have no statutory commencement, the date of the current version.
+- `phases` — staged application: a list of `date` + `what`. For EU acts the dates are the
+  official dates of effect from EUR-Lex (Cellar); a date moved by an amending act names that act.
 - `last_action` — the latest official action on a bill, with its date.
 - `source_ids` — ids from the legislation watch (`us-119-hr-11301`,
   `ca-45-1-c-36`, `uk-4035`, `eu-<CELLAR id>`), so a stage change on a tracked

@@ -5,9 +5,19 @@ headers:
   observable: edge
 name: EU Cyber Resilience Act
 kind: statute
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32024R2847: dates of effect; amended since 2025: 2025-02-11 Regulation (EU) 2025/327 of the European Parliament and of the Council of 11 February 2025 on the European Hea"
+effective: "2024-12-10"
+phases:
+- date: "2024-12-10"
+  what: "Regulation (EU) 2024/2847 in force"
+- date: "2026-06-11"
+  what: "Conformity assessment body notification provisions apply"
+- date: "2026-09-11"
+  what: "Reporting of actively exploited vulnerabilities and severe incidents applies"
+- date: "2027-12-11"
+  what: "Main obligations apply"
 jurisdiction: European Union
 scope: horizontal
 countries:

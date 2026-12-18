@@ -2,8 +2,9 @@
 name: Canada's Anti-Spam Legislation
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://fightspam.gc.ca/"
+effective: "2014-07-01"
 jurisdiction: Canada
 scope: horizontal
 countries:

@@ -2,8 +2,9 @@
 name: SEC Cybersecurity Disclosure Rules
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.federalregister.gov/documents/2023/08/04/2023-16194/cybersecurity-risk-management-strategy-governance-and-incident-disclosure, https://www.sec.gov/corpfin/secg-cybersecurity"
+effective: "2023-09-05"
 jurisdiction: United States (federal)
 scope: horizontal
 countries:

@@ -42,9 +42,21 @@ standards:
     CDR.
 name: Consumer Data Right
 kind: statute
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.cdr.gov.au/, https://www.cdr.gov.au/rollout/cdr-non-bank-lenders-sector"
+effective: "2019-08-12"
+phases:
+- date: "2020-07-01"
+  what: "Banking data sharing"
+- date: "2022-11"
+  what: "Energy sector"
+- date: "2026-07-13"
+  what: "Non-bank lending product data"
+- date: "2026-11-09"
+  what: "Non-bank lending consumer data (initial providers)"
+- date: "2027-05-10"
+  what: "Non-bank lending consumer data (large/smaller providers)"
 jurisdiction: Australia
 scope: sectoral
 countries:

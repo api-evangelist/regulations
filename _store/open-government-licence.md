@@ -12,8 +12,9 @@ slug: open-government-licence
 title: Open Government Licence (OGL)
 kind: licence
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "guidance or industry policy (no statutory commencement); effective = current version. checked against https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+effective: "2014-10-31"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

@@ -6,8 +6,9 @@ headers:
 name: Quebec Law 25
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.quebec.ca/nouvelles/actualites/details/entree-en-vigueur-des-nouvelles-dispositions-de-la-loi-25-50723, https://www.blakes.com/insights/bulletins/2023/quebec-privacy-law-is-your-organization-ready-for"
+effective: "2022-09-22"
 jurisdiction: Canada (Quebec)
 scope: horizontal
 countries:
