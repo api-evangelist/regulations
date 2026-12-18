@@ -1,9 +1,29 @@
 ---
 name: EU Medical Device Regulation
 kind: directive
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32017R0745: dates of effect; amended since 2025: 2025-06-12 Commission Delegated Regulation (EU) 2025/1920 of 12 June 2025 amending Regulation (EU) 2017/745 of the Europe; 2025-11-26 Regulation (EU) 2025/2457 of the European Parliament and of the Council of 26 November 2025 amending Regulatio; 2026-03-20 Commission Delegated Regulation (EU) 2026/1451 of 20 March 2026 amending Regulation (EU) 2017/745 of the Europ; 2026-03-20 Commission Delegated Regulation (EU) 2026/1359 of 20 March 2026 amending Regulation (EU) 2017/745 of the Europ"
+effective: "2017-05-25"
+phases:
+- date: "2017-05-25"
+  what: "provisions apply (official date of effect)"
+- date: "2017-11-26"
+  what: "provisions apply (official date of effect)"
+- date: "2018-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2019-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2020-04-24"
+  what: "provisions apply (official date of effect)"
+- date: "2021-05-26"
+  what: "MDR applies, replacing Directives 90/385/EEC and 93/42/EEC"
+- date: "2023-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2025-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2027-05-26"
+  what: "provisions apply (official date of effect)"
 jurisdiction: European Union
 scope: sectoral
 countries:

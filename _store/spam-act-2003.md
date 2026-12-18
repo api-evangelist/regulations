@@ -2,8 +2,9 @@
 name: Australia Spam Act 2003
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://legislation.gov.au/C2004A01214/asmade/2003-12-12/text/original/pdf, https://www.legislation.gov.au/C2004A01214/2011-01-01/2011-01-01/text/original/epub/OEBPS/document_1/document_1.html"
+effective: "2004-04-10"
 jurisdiction: Australia
 scope: horizontal
 countries:

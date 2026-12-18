@@ -2,8 +2,14 @@
 name: EASA U-space
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32021R0664: dates of effect"
+effective: "2021-05-13"
+phases:
+- date: "2021-05-13"
+  what: "provisions apply (official date of effect)"
+- date: "2023-01-26"
+  what: "Applies"
 jurisdiction: European Union
 scope: sectoral
 countries:

@@ -2,8 +2,9 @@
 name: Uyghur Forced Labor Prevention Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.cbp.gov:443/sites/default/files/assets/documents/2024-Feb/Forced_Labor_Guidance_UFLPA_Fact_Sheet_0.pdf, https://cbp.gov/document/guidance/uflpa-operational-guidance-importers"
+effective: "2022-06-21"
 jurisdiction: United States
 scope: sectoral
 countries:

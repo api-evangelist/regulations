@@ -6,8 +6,12 @@ headers:
 name: European Accessibility Act
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32019L0882: dates of effect"
+effective: "2019-06-27"
+phases:
+- date: "2019-06-27"
+  what: "provisions apply (official date of effect)"
 jurisdiction: European Union
 scope: horizontal
 countries:

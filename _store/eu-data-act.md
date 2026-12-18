@@ -1,9 +1,19 @@
 ---
 name: EU Data Act
 kind: regulation
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32023R2854: dates of effect"
+effective: "2024-01-11"
+phases:
+- date: "2024-01-11"
+  what: "Regulation (EU) 2023/2854 in force"
+- date: "2025-09-12"
+  what: "General application"
+- date: "2026-09-12"
+  what: "Art. 3(1) access-by-design for new connected products"
+- date: "2027-09-12"
+  what: "Unfair-terms rules extend to pre-existing long-term contracts"
 jurisdiction: European Union
 scope: horizontal
 countries:

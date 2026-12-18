@@ -6,8 +6,9 @@ standards:
 name: Sarbanes-Oxley
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.sec.gov/rules/reghist/33-8618.htm, https://SEC.GOV/files/404bfloat-study.pdf"
+effective: "2002-07-30"
 jurisdiction: United States
 scope: horizontal
 countries:

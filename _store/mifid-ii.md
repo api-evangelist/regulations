@@ -2,8 +2,12 @@
 name: MiFID II
 kind: directive
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32014L0065: dates of effect"
+effective: "2014-07-02"
+phases:
+- date: "2014-07-02"
+  what: "Directive 2014/65/EU entered into force"
 jurisdiction: European Union
 scope: sectoral
 countries:

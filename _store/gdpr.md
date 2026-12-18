@@ -15,8 +15,14 @@ headers:
 name: GDPR
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32016R0679: dates of effect"
+effective: "2016-05-24"
+phases:
+- date: "2016-05-24"
+  what: "Entered into force"
+- date: "2018-05-25"
+  what: "Applies"
 jurisdiction: European Union / United Kingdom
 scope: horizontal
 countries:

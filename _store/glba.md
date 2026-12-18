@@ -10,8 +10,9 @@ headers:
 name: Gramm-Leach-Bliley Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.federalregister.gov/documents/2023/11/13/2023-24412/standards-for-safeguarding-customer-information, https://www.ftc.gov/business-guidance/privacy-security/gramm-leach-bliley-act"
+effective: "1999-11-12"
 jurisdiction: United States
 scope: sectoral
 countries:

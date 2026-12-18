@@ -2,8 +2,9 @@
 name: US Communications Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1064.pdf, https://www.fcc.gov/sites/default/files/communications-act-1934.pdf"
+effective: "1934-06-19"
 jurisdiction: United States
 scope: sectoral
 countries:

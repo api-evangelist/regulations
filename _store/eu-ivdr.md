@@ -3,9 +3,33 @@ name: EU IVDR
 title: EU In Vitro Diagnostic Medical Devices Regulation (2017/746)
 slug: eu-ivdr
 kind: regulation
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32017R0746: dates of effect"
+effective: "2017-05-25"
+phases:
+- date: "2017-05-25"
+  what: "Regulation (EU) 2017/746 in force"
+- date: "2017-11-26"
+  what: "provisions apply (official date of effect)"
+- date: "2018-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2019-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2020-11-25"
+  what: "provisions apply (official date of effect)"
+- date: "2022-05-26"
+  what: "Date of application"
+- date: "2023-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2024-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2025-05-26"
+  what: "IVDR QMS required to use extended transition"
+- date: "2027-05-26"
+  what: "provisions apply (official date of effect)"
+- date: "2030-12-31"
+  what: "provisions apply (official date of effect)"
 jurisdiction: European Union
 scope: sectoral
 countries:

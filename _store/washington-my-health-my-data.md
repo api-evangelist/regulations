@@ -2,8 +2,9 @@
 name: Washington My Health My Data Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://atg.wa.gov/protecting-washingtonians-personal-health-data-and-privacy, https://app.leg.wa.gov/RCW/default.aspx?cite=19.373.030"
+effective: "2024-03-31"
 jurisdiction: United States (Washington)
 scope: horizontal
 countries:

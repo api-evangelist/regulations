@@ -1,9 +1,19 @@
 ---
 name: Data (Use and Access) Act 2025
 kind: statute
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement (search result only), https://legislation.gov.uk/uksi/2026/82 (search result only)"
+effective: "2025-06-19"
+phases:
+- date: "2025-06-19"
+  what: "Royal Assent; some provisions in force on assent or 2 months later"
+- date: "2026-02-05"
+  what: "Main data protection changes commenced by Commencement No. 6 Regs (SI 2026/82, made 29 Jan 2026); exact day unconfirmed (gov.uk lists 5 Feb, and also lists Comm"
+- date: "2026-06-19"
+  what: "s.103 data subject complaints duty in force (SI 2026/82)"
+- date: "unconfirme"
+  what: "Stage 4 (smart data schemes, digital verification services, other long-lead-time provisions) staged by later commencement regulations"
 jurisdiction: United Kingdom
 scope: horizontal
 countries:

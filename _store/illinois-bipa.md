@@ -2,8 +2,9 @@
 name: Illinois Biometric Information Privacy Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004, https://www.gtlaw.com/en/insights/2024/8/bipa-update-illinois-limits-liability-and-clarifies-electronic-consent-for-biometric-data-collection"
+effective: "2008-10-03"
 jurisdiction: United States (Illinois)
 scope: horizontal
 countries:

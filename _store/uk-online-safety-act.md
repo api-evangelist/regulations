@@ -1,9 +1,23 @@
 ---
 name: UK Online Safety Act
 kind: statute
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.legislation.gov.uk/ukpga/2023/50, https://www.ofcom.org.uk/online-safety/information-for-industry/roadmap-to-regulation"
+effective: "2025-03-17"
+phases:
+- date: "2023-10-26"
+  what: "Royal Assent"
+- date: "2025-01-17"
+  what: "Part 5 porn age-assurance duties (from knowledge)"
+- date: "2025-03-17"
+  what: "Illegal content safety duties"
+- date: "2025-07-25"
+  what: "Protection of Children codes"
+- date: "2026-09-30"
+  what: "Amended illegal content codes in force"
+- date: "TBD"
+  what: "Categorised services register and additional duties - delayed past summer 2026 pending thresholds"
 jurisdiction: United Kingdom
 scope: horizontal
 countries:

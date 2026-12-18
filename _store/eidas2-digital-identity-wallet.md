@@ -2,8 +2,12 @@
 name: eIDAS 2 / EU Digital Identity Wallet
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32024R1183: dates of effect"
+effective: "2024-05-20"
+phases:
+- date: "2024-05-20"
+  what: "Regulation (EU) 2024/1183 in force (date from recall, not confirmed on fetched page)"
 jurisdiction: European Union
 scope: horizontal
 countries:

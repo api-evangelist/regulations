@@ -9,8 +9,9 @@ slug: ofgem-data-best-practice
 title: Ofgem Data Best Practice Guidance
 kind: regulator-guidance
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "guidance or industry policy (no statutory commencement); effective = current version. checked against https://www.ofgem.gov.uk/sites/default/files/2026-03/data-best-practice-guidance.pdf, https://www.ofgem.gov.uk/sites/default/files/2026-01/DBP_As_A_Code_Obligation_Decision_v2.5_FINAL.pdf"
+effective: "2026-04-01"
 jurisdiction: Great Britain
 scope: sectoral
 countries:
