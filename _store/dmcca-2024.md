@@ -4,8 +4,14 @@ slug: dmcca-2024
 title: Digital Markets, Competition and Consumers Act 2024
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "legislation.gov.uk: c. 13, enacted 2024-05-24; S.I. 2026/1365 (Commencement No. 4, made 2026-12-15) brings Part 4 Chapter 2 (subscription contracts) and Schedules 22 and 23 into force on 2027-01-01"
+last_action: "2026-12-15: Commencement No. 4 Regulations made (S.I. 2026/1365): subscription-contract regime in force 2027-01-01"
+phases:
+- date: "2024-05-24"
+  what: "Royal Assent"
+- date: "2027-01-01"
+  what: "Part 4 Chapter 2 (subscription contracts) and Schedules 22 and 23 in force (S.I. 2026/1365), with the Consumer Subscription Contracts Regulations 2026 (S.I. 2026/1275)"
 jurisdiction: United Kingdom
 scope: horizontal
 countries:
@@ -27,6 +33,7 @@ tags:
 - Digital Markets
 - Interoperability
 - Consumer Protection
+- Subscriptions
 common:
 - type: Legislation
   url: https://www.legislation.gov.uk/ukpga/2024/13/contents
@@ -63,6 +70,12 @@ fair dealing with business users.
     deals with other businesses, which is the doorway a data obligation would come through.
 *   **Pro-competition interventions** - the CMA can go further than conduct rules where it finds an
     adverse effect on competition.
+
+## Subscriptions from 1 January 2027
+
+The Act's consumer half includes a new regime for subscription contracts in Chapter 2 of Part 4. The Commencement No. 4 Regulations ([S.I. 2026/1365](https://www.legislation.gov.uk/uksi/2026/1365/contents/made)), made on 15 December 2026, bring that chapter and Schedules 22 and 23 into force on 1 January 2027. On the same day the [Consumer Subscription Contracts Regulations 2026](https://regulations.apievangelist.com/store/uk-consumer-subscription-contracts-regulations/) set out how cancellation works: consumers can cancel in a cooling-off period at sign-up and at every renewal, and whenever the trader breaches its subscription duties.
+
+For API providers selling monthly or annual plans to UK consumers, this is the part of the Act that applies first and most widely. It needs no designation by the CMA: it reaches every trader with a subscription contract.
 
 ## Why a travel report catalogues it
 
