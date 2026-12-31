@@ -2,8 +2,8 @@
 name: Retail Payment Activities Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "Justice Canada consolidated XML (laws-lois-xml R-7.36): in force, last amended by 2026, c. 3 (in force 2026-12-01)"
 jurisdiction: Canada
 scope: sectoral
 countries:

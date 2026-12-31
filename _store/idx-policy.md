@@ -4,8 +4,8 @@ slug: idx-policy
 title: Internet Data Exchange (IDX)
 kind: industry-policy
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "nar.realtor: NAR Handbook on Multiple Listing Policy (issuer's own site); industry policy, not law"
 jurisdiction: United States (trade association / local MLS)
 scope: sectoral
 countries:

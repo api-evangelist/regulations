@@ -2,8 +2,8 @@
 name: CHIPS and Science Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "Congress.gov: H.R. 4346 (117th) became Public Law 117-167 on 2022-08-09"
 jurisdiction: United States
 scope: sectoral
 countries:

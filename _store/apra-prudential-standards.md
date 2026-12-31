@@ -6,8 +6,8 @@ headers:
 name: APRA Prudential Standards
 kind: regulator-guidance
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "apra.gov.au: APRA publishes its prudential standards (e.g. CPS 230 Operational Risk Management) as current; issuer's own site"
 jurisdiction: Australia
 scope: sectoral
 countries:

@@ -2,8 +2,9 @@
 name: FAA Part 107 and Remote ID
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "eCFR: 14 CFR Part 107 current (latest amendment 2025-11-03)"
+last_action: "2025-11-03: 14 CFR Part 107 amended (eCFR version date)"
 jurisdiction: United States
 scope: sectoral
 countries:

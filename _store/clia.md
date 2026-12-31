@@ -4,8 +4,8 @@ title: Clinical Laboratory Improvement Amendments (CLIA)
 slug: clia
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "eCFR: 42 CFR Part 493 current (latest amendment 2025-01-01); GovInfo: 42 U.S.C. 263a"
 jurisdiction: United States
 scope: sectoral
 countries:

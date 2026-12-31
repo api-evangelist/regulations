@@ -2,8 +2,8 @@
 name: SOPIPA
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "Open States: California SB 1177 approved 2014-09-29, Chapter 839, Statutes of 2014"
 jurisdiction: United States (California, and state adoptions)
 scope: sectoral
 countries:
