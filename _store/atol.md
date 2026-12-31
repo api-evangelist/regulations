@@ -4,8 +4,9 @@ slug: atol
 title: Air Travel Organiser's Licence (ATOL)
 kind: licence
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.legislation.gov.uk/uksi/2012/1017/note, https://www.foxwilliams.com/2026/01/23/atol-advertising-rules-changing-from-1-april-2026-what-travel-businesses-need-to-know/"
+effective: "2012-04-30"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

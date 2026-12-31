@@ -2,8 +2,9 @@
 name: UK Communications Act 2003
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.legislation.gov.uk/uksi/2003/1900/data.html, https://legislation.gov.uk/ukpga/2003/21/part/6/crossheading/supplemental/2003-12-29"
+effective: "2003-07-25"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

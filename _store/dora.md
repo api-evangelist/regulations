@@ -6,8 +6,14 @@ headers:
 name: DORA
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32022R2554: dates of effect"
+effective: "2023-01-16"
+phases:
+- date: "2023-01-16"
+  what: "Entry into force (Reg (EU) 2022/2554)"
+- date: "2025-01-17"
+  what: "Applies"
 jurisdiction: European Union
 scope: sectoral
 countries:

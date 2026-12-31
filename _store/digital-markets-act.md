@@ -4,8 +4,16 @@ slug: digital-markets-act
 title: EU Digital Markets Act (DMA)
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32022R1925: dates of effect"
+effective: "2022-11-01"
+phases:
+- date: "2022-11-01"
+  what: "Entry into force (Reg (EU) 2022/1925)"
+- date: "2023-05-02"
+  what: "Applies"
+- date: "2023-06-25"
+  what: "provisions apply (official date of effect)"
 jurisdiction: European Union
 scope: sectoral
 countries:

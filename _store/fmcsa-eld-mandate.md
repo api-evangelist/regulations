@@ -4,8 +4,9 @@ title: FMCSA Electronic Logging Device Mandate
 slug: fmcsa-eld-mandate
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.federalregister.gov/documents/2015/12/16/2015-31336/electronic-logging-devices-and-hours-of-service-supporting-documents, https://www.fmcsa.dot.gov/hours-service/elds/voluntary-usage-and-compliance-phases"
+effective: "2017-12-18"
 jurisdiction: United States
 scope: sectoral
 countries:

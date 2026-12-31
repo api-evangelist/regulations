@@ -1,9 +1,27 @@
 ---
 name: EU AI Act
 kind: statute
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32024R1689: dates of effect; amended since 2025: 2026-07-08 Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (E"
+effective: "2024-08-01"
+phases:
+- date: "2024-08-01"
+  what: "entered into force"
+- date: "2025-02-02"
+  what: "Chapters I-II: AI literacy and prohibited practices"
+- date: "2025-08-02"
+  what: "general-purpose AI model obligations, governance, penalties"
+- date: "2026-07-27"
+  what: "Articles 102-110 (amendments to other acts), per Digital Omnibus on AI, Regulation (EU) 2026/1744"
+- date: "2026-08-02"
+  what: "general application, including Article 50 transparency"
+- date: "2026-12-02"
+  what: "new prohibitions in Article 5(1)(ba)-(bb), 5(1a)-(1b), per Regulation (EU) 2026/1744"
+- date: "2027-12-02"
+  what: "high-risk obligations for Annex III systems, moved by Regulation (EU) 2026/1744"
+- date: "2028-08-02"
+  what: "high-risk obligations for Annex I systems, moved by Regulation (EU) 2026/1744"
 jurisdiction: European Union
 scope: horizontal
 countries:

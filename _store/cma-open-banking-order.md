@@ -40,8 +40,9 @@ standards:
 name: CMA Open Banking Order
 kind: regulator-guidance
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.gov.uk/cma-cases/review-of-banking-for-small-and-medium-sized-businesses-smes-in-the-uk, https://assets.publishing.service.gov.uk/media/696f478bc1f2c97b3f70f866/CMA_letter_responding_to_FCA_Open_Banking__January_2026.pdf"
+effective: "2017-02-02"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

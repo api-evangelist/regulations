@@ -18,8 +18,9 @@ standards:
 name: HIPAA
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives, https://www.hhs.gov/hipaa/"
+effective: "1996-08-21"
 jurisdiction: United States
 scope: sectoral
 countries:

@@ -4,8 +4,9 @@ slug: air-passenger-protection-regulations
 title: Air Passenger Protection Regulations (APPR)
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://laws.justice.gc.ca/eng/regulations/SOR-2019-150/index.html, https://canadagazette.gc.ca/rp-pr/p1/2024/2024-12-21/html/reg1-eng.html"
+effective: "2019-07-15"
 jurisdiction: Canada
 scope: sectoral
 countries:

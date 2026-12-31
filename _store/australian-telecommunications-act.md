@@ -2,8 +2,9 @@
 name: Australian Telecommunications Act 1997
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.acma.gov.au/"
+effective: "1997-07-01"
 jurisdiction: Australia
 scope: sectoral
 countries:

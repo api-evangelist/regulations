@@ -11,8 +11,9 @@ slug: nar-policy-statement-790
 title: NAR MLS Policy Statement 7.90
 kind: industry-policy
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "guidance or industry policy (no statutory commencement); effective = current version. checked against https://www.nar.realtor/press-releases/nar-introduces-new-mls-policy-to-expand-choice-for-consumers, https://www.nar.realtor/about-nar/policies/multiple-listing-options-for-sellers"
+effective: "2020-05"
 jurisdiction: United States (trade association)
 scope: sectoral
 countries:

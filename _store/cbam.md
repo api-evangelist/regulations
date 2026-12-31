@@ -1,9 +1,23 @@
 ---
 name: Carbon Border Adjustment Mechanism
 kind: regulation
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32023R0956: dates of effect; amended since 2025: 2025-10-08 Regulation (EU) 2025/2083 of the European Parliament and of the Council of 8 October 2025 amending Regulation "
+effective: "2023-05-17"
+phases:
+- date: "2023-05-17"
+  what: "provisions apply (official date of effect)"
+- date: "2023-10-01"
+  what: "Transitional reporting period begins"
+- date: "2024-12-31"
+  what: "provisions apply (official date of effect)"
+- date: "2026-01-01"
+  what: "Definitive period; 50 t/year de minimis threshold"
+- date: "2027-01-01"
+  what: "provisions apply (official date of effect)"
+- date: "2027-02-01"
+  what: "First sale of CBAM certificates (per 2025/2083 simplification)"
 jurisdiction: European Union
 scope: sectoral
 countries:

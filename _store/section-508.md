@@ -6,8 +6,9 @@ headers:
 name: Section 508
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.federalregister.gov/documents/2017/01/18/2017-00395/information-and-communication-technology-ict-standards-and-guidelines, https://www.section508.gov/blog/section-508-refresh"
+effective: "1998-08-07"
 jurisdiction: United States
 scope: sectoral
 countries:

@@ -2,8 +2,12 @@
 name: European Chips Act
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32023R1781: dates of effect"
+effective: "2023-09-21"
+phases:
+- date: "2023-09-21"
+  what: "Regulation (EU) 2023/1781 entered into force"
 jurisdiction: European Union
 scope: sectoral
 countries:

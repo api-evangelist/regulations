@@ -2,8 +2,20 @@
 name: Sustainable Finance Disclosure Regulation
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32019R2088: dates of effect"
+effective: "2019-12-29"
+phases:
+- date: "2019-12-29"
+  what: "provisions apply (official date of effect)"
+- date: "2020-07-12"
+  what: "provisions apply (official date of effect)"
+- date: "2021-03-10"
+  what: "Level 1 disclosures apply"
+- date: "2022-01-01"
+  what: "provisions apply (official date of effect)"
+- date: "2023-01-01"
+  what: "Level 2 RTS (Delegated Reg. 2022/1288) apply"
 jurisdiction: European Union
 scope: sectoral
 countries:

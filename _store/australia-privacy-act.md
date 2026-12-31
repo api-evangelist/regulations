@@ -2,8 +2,9 @@
 name: Privacy Act 1988
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.oaic.gov.au/privacy/the-privacy-act, https://www.oaic.gov.au/news/media-centre/pasing-of-bill-a-significant-step-for-australias-privacy-law"
+effective: "1989-01-01"
 jurisdiction: Australia
 scope: horizontal
 countries:

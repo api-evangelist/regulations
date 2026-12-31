@@ -5,9 +5,21 @@ standards:
   note: The harmonised safety standards manufacturers use to demonstrate conformity.
 name: EU Machinery Regulation
 kind: regulation
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: partially-in-force
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32023R1230: dates of effect; amended since 2025: 2026-07-08 Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (E"
+effective: "2023-07-19"
+phases:
+- date: "2023-07-19"
+  what: "provisions apply (official date of effect)"
+- date: "2024-01-20"
+  what: "provisions apply (official date of effect)"
+- date: "2024-07-20"
+  what: "provisions apply (official date of effect)"
+- date: "2026-10-20"
+  what: "provisions apply (official date of effect)"
+- date: "2027-01-20"
+  what: "General application; Directive 2006/42/EC applies to machinery placed on market before this date (adopted law)"
 jurisdiction: European Union
 scope: sectoral
 countries:

@@ -4,8 +4,9 @@ slug: vow-policy
 title: Virtual Office Website (VOW)
 kind: industry-policy
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "guidance or industry policy (no statutory commencement); effective = current version. checked against https://www.nar.realtor/about-nar/policies/mls-policy/2027-mls-policy-changes, https://www.nar.realtor/news/real-estate-news/nar-modernizes-mls-policies"
+effective: "2026-01"
 jurisdiction: United States (trade association / local MLS)
 scope: sectoral
 countries:

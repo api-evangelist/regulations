@@ -17,8 +17,14 @@ standards:
 name: eIDAS
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32014R0910: dates of effect"
+effective: "2014-09-17"
+phases:
+- date: "2014-09-17"
+  what: "Regulation (EU) 910/2014 entered into force (date from recall, EUR-Lex page did not render)"
+- date: "2016-07-01"
+  what: "Trust services provisions apply"
 jurisdiction: European Union
 scope: horizontal
 countries:

@@ -14,8 +14,16 @@ standards:
 name: Strong Customer Authentication
 kind: directive
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32018R0389: dates of effect"
+effective: "2018-03-14"
+phases:
+- date: "2018-03-14"
+  what: "provisions apply (official date of effect)"
+- date: "2019-03-14"
+  what: "provisions apply (official date of effect)"
+- date: "2019-09-14"
+  what: "Applies (EU and UK); EU e-commerce enforcement migration to 2020-12-31; UK e-commerce 2022-03-14"
 jurisdiction: European Union / United Kingdom
 scope: sectoral
 countries:

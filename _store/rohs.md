@@ -2,8 +2,12 @@
 name: RoHS
 kind: directive
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32011L0065: dates of effect; amended since 2025: 2025-09-08 Commission Delegated Directive (EU) 2025/2364 of 8 September 2025 amending Directive 2011/65/EU of the Europea; 2025-09-08 Commission Delegated Directive (EU) 2025/1802 of 8 September 2025 amending Directive 2011/65/EU of the Europea; 2025-09-08 Commission Delegated Directive (EU) 2025/2363 of 8 September 2025 amending Directive 2011/65/EU of the Europea; 2025-11-26 Directive (EU) 2025/2456 of the European Parliament and of the Council of 26 November 2025 amending Directive "
+effective: "2011-07-21"
+phases:
+- date: "2011-07-21"
+  what: "provisions apply (official date of effect)"
 jurisdiction: European Union
 scope: sectoral
 countries:

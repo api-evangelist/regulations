@@ -2,8 +2,9 @@
 name: ADA Title III (web accessibility)
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.ada.gov/law-and-regs/ada/"
+effective: "1992-01-26"
 jurisdiction: United States (federal)
 scope: horizontal
 countries:

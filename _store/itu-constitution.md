@@ -2,8 +2,9 @@
 name: ITU Constitution and Radio Regulations
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.itu.int/en/mediacentre/Pages/PR-2024-07-04-ITU-Radio-Regulations.aspx"
+effective: "1994-07-01"
 jurisdiction: International
 scope: sectoral
 regions:

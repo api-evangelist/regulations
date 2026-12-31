@@ -6,8 +6,9 @@ headers:
 name: OSFI Guideline B-13
 kind: regulator-guidance
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "guidance or industry policy (no statutory commencement); effective = current version. checked against https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-releases-final-guideline-b-13-technology-cyber-risk-management-letter-2022"
+effective: "2024-01-01"
 jurisdiction: Canada
 scope: sectoral
 countries:

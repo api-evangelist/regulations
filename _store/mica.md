@@ -2,8 +2,16 @@
 name: MiCA
 kind: regulation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "EUR-Lex Cellar, CELEX 32023R1114: dates of effect"
+effective: "2023-06-29"
+phases:
+- date: "2023-06-29"
+  what: "Entered into force"
+- date: "2024-06-30"
+  what: "Titles III and IV (ARTs and EMTs/stablecoins) apply"
+- date: "2024-12-30"
+  what: "Rest of Regulation applies (CASPs)"
 jurisdiction: European Union
 scope: sectoral
 countries:

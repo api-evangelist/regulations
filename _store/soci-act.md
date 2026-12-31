@@ -2,8 +2,9 @@
 name: Security of Critical Infrastructure Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-18"
+status_basis: "checked against https://www.homeaffairs.gov.au/nat-security/files/cic-factsheet-security-of-critical-infrastructure-act-2018.pdf, https://www.legislation.gov.au/C2018A00029/2025-04-04"
+effective: "2018-07-11"
 jurisdiction: Australia
 scope: sectoral
 countries:
