@@ -4,8 +4,8 @@ slug: ferc-order-889
 title: FERC Order 889 (OASIS)
 kind: regulator-guidance
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "eCFR: 18 CFR Part 37 (Order No. 889 OASIS rules) current (latest amendment 2021-08-02)"
 jurisdiction: United States (federal)
 scope: sectoral
 countries:

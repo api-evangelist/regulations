@@ -9,8 +9,8 @@ slug: ontario-reg-633-21
 title: Ontario Regulation 633/21 (Energy Data)
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "Ontario e-Laws regulations table: O. Reg. 633/21 'Energy Data' under the Electricity Act, 1998, on e-Laws, not revoked"
 jurisdiction: Ontario, Canada
 scope: sectoral
 countries:

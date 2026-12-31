@@ -7,8 +7,8 @@ standards:
 name: Drug Supply Chain Security Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "GovInfo: 21 U.S.C. 360eee-1 (DSCSA requirements) in the current US Code"
 jurisdiction: United States
 scope: sectoral
 countries:

@@ -13,9 +13,10 @@ standards:
     exception.
 name: PSD3 & PSR
 kind: directive
-status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status: passed-chamber
+status_as_of: "2026-12-30"
+status_basis: "EUR-Lex: Council first-reading positions adopted 2026-10-29 (Position (EU) No 13/2026, directive; No 14/2026, regulation); Commission communication 2026-11-03 (COM(2026) 609). Awaiting the European Parliament's second reading; nothing adopted"
+last_action: "2026-11-25: Council statement of reasons on Position (EU) No 14/2026 (PSR) published"
 jurisdiction: European Union
 scope: sectoral
 countries:

@@ -4,8 +4,8 @@ title: GxP — Good Laboratory, Clinical and Manufacturing Practice
 slug: gxp
 kind: framework
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "eCFR: 21 CFR Parts 58 (GLP), 211 (GMP, latest amendment 2025-12-18) and 820 (quality system, latest amendment 2026-02-04) current"
 jurisdiction: International
 scope: sectoral
 regions:

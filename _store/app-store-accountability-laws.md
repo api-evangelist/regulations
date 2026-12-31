@@ -2,8 +2,8 @@
 name: App Store Accountability Laws
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "Open States: Utah SB 142 (2025) signed 2025-03-26; Texas SB 2420 (89R) signed 2025-05-27, effective 2026-01-01"
 jurisdiction: United States (state)
 scope: horizontal
 countries:

@@ -2,8 +2,8 @@
 name: US State Comprehensive Privacy Laws
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "Open States: Virginia Consumer Data Protection Act (2021 SB 1392 / HB 2307, Chapters 36 and 35); Colorado SOS eDocket: Colorado Privacy Act rules 4 CCR 904-3 in effect. The count of states is not re-verified here"
 jurisdiction: United States (state, 20 in effect)
 scope: horizontal
 countries:

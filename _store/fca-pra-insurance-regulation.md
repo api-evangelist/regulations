@@ -2,8 +2,8 @@
 name: FCA and PRA Insurance Regulation
 kind: regulator-guidance
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "handbook.fca.org.uk: the FCA Handbook, the current rulebook (issuer's own site)"
 jurisdiction: United Kingdom
 scope: sectoral
 countries:

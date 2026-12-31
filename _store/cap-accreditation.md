@@ -4,8 +4,8 @@ title: College of American Pathologists Laboratory Accreditation Program
 slug: cap-accreditation
 kind: accreditation
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "cap.org: the College of American Pathologists' accreditation programme page (issuer's own site); accreditation, not law"
 jurisdiction: United States
 scope: sectoral
 countries:

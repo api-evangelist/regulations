@@ -2,8 +2,9 @@
 name: German Supply Chain Due Diligence Act
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "gesetze-im-internet.de: Lieferkettensorgfaltspflichtengesetz of 16 July 2021 (BGBl. I S. 2959), in force 2023-01-01 (Art. 5(1)); some provisions from 2021-07-23"
+effective: "2023-01-01"
 jurisdiction: Germany
 scope: sectoral
 countries:

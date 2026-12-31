@@ -2,8 +2,8 @@
 name: US State and Local Employment AI Laws
 kind: statute
 status: in-force
-status_as_of: "2026-12-16"
-status_basis: "default"
+status_as_of: "2026-12-30"
+status_basis: "Open States: Illinois HB 3773, Public Act 103-0804, effective 2026-01-01. NYC Local Law 144 (city law) not re-verified here"
 jurisdiction: United States (state and municipal)
 scope: sectoral
 countries:
